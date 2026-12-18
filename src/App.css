@@ -1,0 +1,135 @@
+:root {
+  --bg: #f4f6fb;
+  --surface: #ffffff;
+  --text: #18202c;
+  --muted: #5a6577;
+  --primary: #1d4ed8;
+  --primary-soft: #e8efff;
+  --border: #dfe5ef;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.pagina {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.cabecalho {
+  background: #0f172a;
+  color: #ffffff;
+  padding: 44px 0;
+  border-bottom: 4px solid var(--primary);
+}
+
+.selo {
+  display: inline-block;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  background: rgba(255, 255, 255, 0.12);
+  padding: 4px 10px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.cabecalho h1 {
+  font-size: 32px;
+  margin-bottom: 6px;
+}
+
+.cabecalho p {
+  color: #cbd5e1;
+}
+
+.principal {
+  flex: 1;
+  padding: 36px 20px 48px;
+}
+
+.topo-secao {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 20px;
+}
+
+.topo-secao h2 {
+  font-size: 22px;
+}
+
+.topo-secao span {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.grade-eventos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+.evento-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.categoria {
+  align-self: flex-start;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--primary);
+  background: var(--primary-soft);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.evento-card h3 {
+  font-size: 18px;
+}
+
+.detalhes {
+  list-style: none;
+  font-size: 14px;
+  color: var(--muted);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.detalhes strong {
+  color: var(--text);
+}
+
+.rodape {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  padding: 18px 0;
+  text-align: center;
+  font-size: 14px;
+  color: var(--muted);
+}
